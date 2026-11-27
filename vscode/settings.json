@@ -1,0 +1,9 @@
+{
+    "workbench.colorTheme": "Gruvbox in Black Bordered",
+    "editor.inlineSuggest.edits.allowCodeShifting": "never",
+    "editor.inlineSuggest.edits.renderSideBySide": "never",
+    "editor.inlineSuggest.enabled": false,
+    "chat.disableAIFeatures": true,
+    "editor.parameterHints.enabled": false,
+    "terminal.external.osxExec": "Ghostty.app"
+}

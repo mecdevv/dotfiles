@@ -3,6 +3,8 @@ start-at-login = true
 enable-normalization-flatten-containers = true
 enable-normalization-opposite-orientation-for-nested-containers = true
 
+on-focus-changed = ['move-mouse window-lazy-center']
+
 [gaps]
 inner.horizontal = 7
 inner.vertical = 7
@@ -17,9 +19,9 @@ preset = 'qwerty'
 [mode.main.binding]
 # Terminal
 alt-enter = '''exec-and-forget osascript -e '
-tell application "kitty"
-    do script ""
+tell application "Ghostty"
     activate
+    new window
 end tell'
 '''
 
@@ -77,7 +79,10 @@ alt-shift-q = 'close'
 
 # Resize
 alt-minus = 'resize smart -50'
+alt-shift-minus = 'resize smart -100'
+
 alt-equal = 'resize smart +50'
+alt-shift-equal = 'resize smart +100'
 
 # Enter service mode (for additional commands)
 alt-shift-semicolon = 'mode service'
